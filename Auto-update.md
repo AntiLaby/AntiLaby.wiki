@@ -1,0 +1,6 @@
+### Auto-update of AntiLaby
+
+Auto-update keeps your AntiLaby up to date. On every server reload / restart AntiLaby will check if an update is available. If a newer version is available it will download and install the newest version of AntiLaby. After the next server reload / restart the newest version will be live.
+You will receive only tested stable versions and no beta updates.
+
+Of course you can disable auto-update in the [configuration file](https://github.com/NathanNr/AntiLaby/wiki/Configuration): Set _AntiLaby.Update.AutoUpdate_ to _false_.
