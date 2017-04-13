@@ -14,6 +14,7 @@ AntiLaby collects following anonymous data:
 * System arch
 * Operating system
 * Java version
+* Server location
 * [Auto-update](https://github.com/NathanNr/AntiLaby/wiki/Auto-update) status
 * [Bypass permission](https://github.com/NathanNr/AntiLaby/wiki/Bypass-permission) status
 
