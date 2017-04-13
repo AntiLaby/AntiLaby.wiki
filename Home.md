@@ -3,4 +3,6 @@ AntiLaby is a [Minecraft](https://minecraft.net/) [Spigot](https://www.spigotmc.
 
 * [Getting started](https://github.com/NathanNr/AntiLaby/wiki/Getting-started)
 * [Configuration](https://github.com/NathanNr/AntiLaby/wiki/Configuration)
+* [About auto-update](https://github.com/NathanNr/AntiLaby/wiki/Auto-update)
+* [Troubleshooting](https://github.com/NathanNr/AntiLaby/wiki/Troubleshooting)
 * [How to use the API](https://github.com/NathanNr/AntiLaby/wiki/AntiLaby-API)
