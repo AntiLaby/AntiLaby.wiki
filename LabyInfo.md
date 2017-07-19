@@ -1,0 +1,1 @@
+With the command _/labyinfo <player>_ and the permission _antilaby.labyinfo_ you can check if a player uses LabyMod.
