@@ -5,4 +5,4 @@ You will receive only tested stable versions and no beta updates.
 
 If you are using a beta version you will not get updates! You have to update manually.
 
-Of course you can disable auto-update in the [configuration file](https://github.com/NathanNr/AntiLaby/wiki/Configuration): Set _AntiLaby.Update.AutoUpdate_ to _false_.
+Of course you can disable auto-update in the [configuration file](https://github.com/AntiLaby/AntiLaby/wiki/Configuration): Set _AntiLaby.Update.AutoUpdate_ to _false_.
