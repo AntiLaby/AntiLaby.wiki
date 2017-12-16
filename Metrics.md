@@ -15,8 +15,8 @@ AntiLaby collects following anonymous data:
 * Operating system
 * Java version
 * Server location
-* [Auto-update](https://github.com/NathanNr/AntiLaby/wiki/Auto-update) status
-* [Bypass permission](https://github.com/NathanNr/AntiLaby/wiki/Bypass-permission) status
+* [Auto-update](https://github.com/AntiLaby/AntiLaby/wiki/Auto-update) status
+* [Bypass permission](https://github.com/AntiLaby/AntiLaby/wiki/Bypass-permission) status
 * Join kick
 
 This has nearly no effect on the server performance. 
