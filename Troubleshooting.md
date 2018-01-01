@@ -1,1 +1,1 @@
-_coming soon_
+The Troubleshooting page is coming soon. Maybe the [FAQ-page](https://github.com/AntiLaby/AntiLaby/wiki/FAQ) can help you. If you still have a problem please [create an issue](https://github.com/AntiLaby/AntiLaby/issues).
