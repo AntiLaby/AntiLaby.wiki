@@ -1,3 +1,2 @@
-Since version 1.7.6 AntiLaby has an API. How to use the API:
-
-https://github.com/AntiLaby/AntiLaby/blob/master/src/com/github/nathannr/antilaby/examples/Example.java
+# How to use the AntiLaby-API
+Since [version 1.7.6](https://github.com/AntiLaby/AntiLaby/releases/tag/1.7.6) AntiLaby has an API, but currently we are working on AntiLaby [v2.0](https://github.com/AntiLaby/AntiLaby/milestone/1) with many API changes and new features. If you still want to use the old API, [here](https://github.com/AntiLaby/AntiLaby/blob/1.11/src/com/github/nathannr/antilaby/examples/Example.java) you can find an example class for the current API (v1.11). The new API will come with a better documentation and a full example plug-in and [many new features](https://github.com/AntiLaby/AntiLaby/issues/12). Plug-ins which use the old API will not be compatible with AntiLaby 2.0.
