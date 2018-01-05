@@ -1,4 +1,6 @@
-# How to use AntiLaby on a [BungeeCord](https://www.spigotmc.org/wiki/bungeecord/) server network
+### How to use AntiLaby on a [BungeeCord](https://www.spigotmc.org/wiki/bungeecord/) server network
 Using AntiLaby on a [BungeeCord](https://www.spigotmc.org/wiki/bungeecord/) server network is very easy. You have to [install](https://github.com/AntiLaby/AntiLaby/wiki/Install-AntiLaby-on-Spigot) the AntiLaby [Spigot](https://www.spigotmc.org/wiki/spigot/) plug-in on every [Spigot](https://www.spigotmc.org/wiki/spigot/) server where players can join directly from their main menu on, usually that are your lobby or hub servers. After that the AntiLaby settings will be accepted on every other server in your network, so you mostly don't have to install AntiLaby on _every_ Spigot server.
+
+**Important**: If you are using a CloudSystem or dynamic servers you have to disable [auto-update](https://github.com/AntiLaby/AntiLaby/wiki/Auto-update)!
 
 Installing AntiLaby directly on your [BungeeCord](https://www.spigotmc.org/wiki/bungeecord/) server as a [BungeeCord](https://www.spigotmc.org/wiki/bungeecord/) plug-in is [planned for version 3.0](https://github.com/AntiLaby/AntiLaby/issues/26) of AntiLaby.
