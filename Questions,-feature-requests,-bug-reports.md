@@ -1,0 +1,1 @@
+If you have a question, a feature request or you want to report a bug, please create an [issue](https://github.com/AntiLaby/AntiLaby/issues)!
