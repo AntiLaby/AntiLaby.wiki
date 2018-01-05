@@ -1,4 +1,4 @@
-### The installation of AntiLaby on your Minecraft server is easy. AntiLaby is currently compatible to every Minecraft version of 1.8 to 1.12.2.
+### The installation of AntiLaby on your Minecraft [Spigot](https://www.spigotmc.org/wiki/spigot/) server is easy. AntiLaby is currently compatible to every Minecraft version of 1.8 to 1.12.2.
 
 1. Download the newest version of [AntiLaby on SpigotMC](https://www.spigotmc.org/resources/21347/)
 2. Move the file to the plugin folder of your Bukkit / Spigot server. If you use BungeeCord it is sufficient to install this plugin on every hub server.
