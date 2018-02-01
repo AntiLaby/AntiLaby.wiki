@@ -1,0 +1,1 @@
+AntiLaby 2.0 comes with a bunch of new features and as such, the API has changed in many ways. The following article provides multiple pairs of code, the first one beeing the old way, the second one the new way
