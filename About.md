@@ -1,4 +1,4 @@
-AntiLaby is an open source Minecraft Spigot plug-in to disable functions of the Minecraft [LabyMod modification](https://www.labymod.net/). LabyMod provides multiple functions to improve the Minecraft client, with AntiLaby you can block them on your server.
+AntiLaby is an open source Minecraft Bukkit plug-in to disable functions of the Minecraft [LabyMod modification](https://www.labymod.net/). LabyMod provides multiple functions to improve the Minecraft client, with AntiLaby you can block them on your server.
 
 The first version of AntiLaby has been published on Apr 6, 2016 on [SpigotMC](https://www.spigotmc.org/resources/21347/history), after that many updates with new features and bug fixes have been published and will be published in the future. AntiLaby has reached over 14,000 downloads and very nice ratings. Currently more than 350 servers are using AntiLaby, most of them are located in Germany.
 
