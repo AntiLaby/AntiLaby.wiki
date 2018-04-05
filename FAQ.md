@@ -7,6 +7,6 @@
 | Q | _The join commands do not work._                                                                                                                                                |
 | A | The join commands will only be executed at the join of players without OP or the permission antilaby.bypasscommands.                                                            |
 | Q | _Error: UnsupportedClassVersionError_                                                                                                                                           |
-| A | Please try to update or reinstall Java on your server.                                                                                                                          |
+| A | Please try to update your server to Java 8.                                                                                                                          |
 | Q | _Is there a version for Minecraft 1.7 or earlier?_                                                                                                                              |
 | A | No, only versions from 1.8 and above are supported. There is no LabyMod for earlier versions, so it would be useless to use AntiLaby on a server with Minecraft 1.7 or earlier. |
