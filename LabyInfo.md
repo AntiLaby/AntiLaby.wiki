@@ -1,1 +1,1 @@
-With the command "/labyinfo <player>" and the permission "antilaby.labyinfo" you can check if a player uses LabyMod. This command is currently not supported, after you have reloaded your server ([#6](https://github.com/NathanNr/AntiLaby/issues/6)).
+With the command "/labyinfo <player>" and the permission "antilaby.labyinfo" you can check if a player uses LabyMod.
