@@ -10,5 +10,5 @@ AntiLaby has been developed by [NathanNr](https://github.com/NathanNr) from the 
 * [[Getting started|Getting-started]]
 * [[Configuration]]
 * [[FAQ]]
-* [[Troubleshooting]]
+* [[Support|Support]]
 * [[How to use the API|AntiLaby-API]]
