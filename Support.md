@@ -1,10 +1,10 @@
 # How can we help you?
 ### I have a question about AntiLaby
 Please follow these steps:
-* Please look at the [FAQ](https://github.com/AntiLaby/AntiLaby/wiki/FAQ) page, your question migth already be answered.
-* You can find at the right side other wiki pages that can answer questions about specified features of AntiLaby
-* If your question could not be answered, please [create an issue](https://github.com/AntiLaby/AntiLaby/issues)
+* Please look at the [[FAQ]] page, your question migth already be answered.
+* You can find at the right side other wiki pages that can answer questions about specified features of AntiLaby.
+* If your question could not be answered, please [create an issue](https://github.com/AntiLaby/AntiLaby/issues).
 ### I have an error in my server console
-* [Here](https://github.com/AntiLaby/AntiLaby/wiki/Troubleshooting) we have a troubleshooting page for you, that hopefully can help you to fix the problem. If that could not help you, please look into [the issues](https://github.com/AntiLaby/AntiLaby/issues) if it has been reported before, if not please [create an issue](https://github.com/AntiLaby/AntiLaby/issues), so we can help you or that we can fix the bug.
+* [[Here|Troubleshooting]] _will be_ a troubleshooting page for you, that hopefully can help you to fix the problem. If that could not help you, please look into the [issues](https://github.com/AntiLaby/AntiLaby/issues). If your question has not been answered before, please [create an issue](https://github.com/AntiLaby/AntiLaby/issues/new).
 ### I want to report a bug or I want to give a feature request
-* Feel free to create an [issue](https://github.com/AntiLaby/AntiLaby/issues).
+* Feel free to [create an issue](https://github.com/AntiLaby/AntiLaby/issues).
