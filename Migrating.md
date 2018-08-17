@@ -1,1 +1,2 @@
-AntiLaby 2.0 comes with a bunch of new features and as such, the API has changed in many ways. The following article provides multiple pairs of code, the first one beeing the old way, the second one the new way
+### AntiLaby 2.0 comes with a bunch of new API features and improvements. This guide will help you to migrate your code from older API versions to use the new API.
+_This guide will be available if the new API is ready to use._
