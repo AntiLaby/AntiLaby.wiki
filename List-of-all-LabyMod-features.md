@@ -1,7 +1,7 @@
 ## Here you can see a list of all LabyMod features. You can use them in your configuration file.
 ### Features
 
-| ID / Name          | Description                                             | LabyMod Default | AntiLaby Default |
+| ID / Name          | Description (_unofficial_)                              | LabyMod Default | AntiLaby Default |
 |--------------------|---------------------------------------------------------|-----------------|------------------|
 | BLOCKBUILD         |                                                         |                 |                  |
 | IMPROVED_LAVA      |                                                         |                 |                  |
@@ -19,7 +19,7 @@
 ### Legacy features (LabyMod 2 and below)
 _These features are used in older versions of LabyMod and are not part of the current version of LabyMod. It is still recommended to configure these features since some players are using older versions of LabyMod._
 
-| ID / Name       | Description                                                                   | AntiLaby Default |
+| ID / Name       | Description (_unofficial_)                                                    | AntiLaby Default |
 |-----------------|-------------------------------------------------------------------------------|------------------|
 | FOOD            |                                                                               |                  |
 | GUI             |                                                                               |                  |
