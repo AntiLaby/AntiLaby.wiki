@@ -9,4 +9,4 @@ Of course you can disable auto-update in the [configuration file](https://github
 
 **Important**: Please **disable** auto-update if you use a CloudSystem or dynamic servers!
 
-Note: For version 2.0 of AntiLaby is a new [auto-update system](https://github.com/AntiLaby/AntiLaby/issues/18) planned.
+Note: We are working on a [new auto-update system](https://github.com/AntiLaby/AntiLaby/issues/18) for AntiLaby 2.0.
